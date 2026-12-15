@@ -14,6 +14,7 @@ This is where we publish the open-source side of that work: skills, tools and ex
 | Project | What it is |
 |---|---|
 | [atomesus-skills](https://github.com/AtomesusLabs/atomesus-skills) | Ready-to-use skills for the Atomesus CODE agent: code review, debugging, tests, security, docs, and PDF, Word, Excel and PowerPoint files |
+| [atomesus-shape](https://github.com/AtomesusLabs/atomesus-shape) | Headless 3D modeling engine in Rust: short scripts to watertight solids, previews and GLB, STL or OBJ files, with a CLI and an MCP server |
 
 More tools are on the way. Star or watch the repos you care about to hear about new releases.
 
